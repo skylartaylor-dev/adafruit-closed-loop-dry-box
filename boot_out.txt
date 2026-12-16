@@ -1,0 +1,5 @@
+Adafruit CircuitPython 11.0.0 on 2026-12-08; Adafruit QT Py ESP32-S3 no psram with ESP32S3
+Board ID:adafruit_qtpy_esp32s3_nopsram
+architecture:xtensawin
+UID:90DA72714DCC
+MAC:90:DA:72:71:4D:CC
