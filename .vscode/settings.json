@@ -6,7 +6,7 @@
     "python.analysis.extraPaths": [
         "c:\\Users\\skylo\\.vscode\\extensions\\joedevivo.vscode-circuitpython-0.1.20-win32-x64\\boards\\0x239A\\0x811A",
         "c:\\Users\\skylo\\.vscode\\extensions\\joedevivo.vscode-circuitpython-0.1.20-win32-x64\\stubs",
-        "c:\\Users\\skylo\\AppData\\Roaming\\Code\\User\\globalStorage\\joedevivo.vscode-circuitpython\\bundle\\20261216\\adafruit-circuitpython-bundle-py-20261216\\lib"
+        "c:\\Users\\skylo\\AppData\\Roaming\\Code\\User\\globalStorage\\joedevivo.vscode-circuitpython\\bundle\\20261217\\adafruit-circuitpython-bundle-py-20261217\\lib"
     ],
     "circuitpython.board.version": "11.0.0",
     "circuitpython.board.vid": "0x239A",
